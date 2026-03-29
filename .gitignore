@@ -1,0 +1,15 @@
+# --- Específico de macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Específico de Windows ---
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+
+# --- Archivos de editores (opcional pero recomendado) ---
+.vscode/
+.idea/
+*.swp
